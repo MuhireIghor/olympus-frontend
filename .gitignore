@@ -31,7 +31,6 @@ build
 
 # misc
 .DS_Store
-.env
 
 # debug
 npm-debug.log*
@@ -45,9 +44,9 @@ yarn-error.log*
 # Hardhat
 cache
 
-.vscode
 
 src/typechain
 
 # We use Yarn - prevent this file from being committed to avoid confusion
 package-lock.json
+config.bat
